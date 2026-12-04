@@ -13,7 +13,7 @@ def reverse_string(s: str):
 
 def main():
     #print("hello world")
-    hello("Late Nights!")
+    hello("Coffee!")
     print(add(3, 4))
     print(subtract(7, 2))
     print(reverse_string("hello"))
